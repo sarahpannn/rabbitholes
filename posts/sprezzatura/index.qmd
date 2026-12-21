@@ -1,0 +1,59 @@
+---
+title: "On Sprezzatura"
+author:
+  - "Sarah Pan"
+date: "2026-12-21"
+description: "A post-semester reflection / rant"
+image: "images/beatrice-and-benedick.jpeg"
+draft: false
+---
+
+![](images/beatrice-and-benedick.jpeg){fig-align="center" width="391"}
+
+A wave of exaltation and exhaustion passes over me as I reflect on my most recent semester at MIT. 
+This was my third fall at the institution and perhaps the one of the most fulfilling intellectually. 
+I took seven classes, a cruel and unusual choice, which led to many awkward explanations of my finals week schedule. 
+But from grad classes—where I was engrossed in things like latency hiding on a Blackwell and finding evolutionary patterns in PLM representations—to an intro EE class run amok with freshmen on PNR, one class surprisingly took the cake: the Shakespeare class I cross-enrolled in at Harvard.
+
+Our first play was *Titus Andronicus*; this tale, Shakespeare’s goriest, was something akin to a gradual and never-ending descent into hell. 
+Not just in the chronology of the play but in reference to the classical literature it draws upon. 
+In class, we revisited the fears of antiquity 2000 years past, somehow made more severe through the lens of Elizabethan qualms. 
+Squinting in the dim light of the lecture hall, I opened my phone to OpenAI’s X post on a solution to Navier-Stokes. 
+Despite strong rumors circulating tech Twitter the previous week, that moment left me shell-shocked. 
+Our turning to reason, the very thing that brought us enlightenment and rebirth, now subverts itself, every agentic accomplishment somehow a mutiny against mankind. 
+Now, we face the worship of reason as our modern descent into hell.
+
+All semester, I would deal with my peers' confusion about my taking this Shakespeare class, and perhaps their confusion was just considering the opportunity cost of applying oneself in college nowadays. 
+But without awe for the great human invention of civilization and the fruits of its cultivation, the invention and culture of science and engineering included, how can we possibly feel genuine motivation in our efforts?
+
+> “In the sphere of thought, sober civilization is roughly synonymous with science. But science, unadulterated, is not satisfying; men need also passion and art and religion. Science may set limits to knowledge but should not set limits to imagination.” - Bertrand Russell in *The History of Western Philosophy*
+
+Imbuing ingenuity into a machine has undoubtedly turned the world on its head—and in a notably short interval of time as well. 
+But much remains in what can be imagined. 
+Under the guise of market efficiency and RSI and all things that feel like the rug being pulled out from under us are definable problems that need human imagination and whimsy and dogma. 
+Our reinforcement learning algorithms kinda suck. 
+Our energy infrastructure is stuck in the ‘60s, and our chip manufacturing processes remain tightly bottlenecked. 
+Our very contraption of capitalism creates objectives whose outcomes, let alone externalities, affect us in unexpected and intractably complex ways. 
+
+It is hard to imagine a world where AI eliminates all useful work for humans when its inputs are so tightly restricted; it’s harder to imagine a world, even if AI proliferates at light speed, where we, with thousands of years of wondering and wishing and thinking under our belts, are content to bore ourselves tending to our gardens.
+
+This conclusion would be hard to arrive at from certain circles because this is precisely the antithesis of our contemporary ideal of science and “meritocracy”—-that competition leads to optimal outcomes and unilateral benefits for those superior. 
+Competition between companies leads to lower prices. 
+Differences in SAT scores and GPAs lead to our ability to admit the brightest students. 
+We are promised that competition filters out the unfit and leads to the identification and cultivation of greatness.
+
+But how could we possibly reconcile that ethos with the notion that we cannot know what we don’t? 
+If we spend all of our time and energy optimizing for what is prescribed to us, doesn’t that kind of defeat the point? 
+How are we to break new ground? 
+When are we supposed to exercise the imagination that is so central to our development as a society, as a species? 
+Who could have imagined harsh competition also correlates with collusion, echo chambers at our top academic institutions, and individuals who cannot fathom the importance of literature, faith, and pure mathematics? 
+All of my most formative experiences happened because I yearned for more than was in reach, for things that were wildly out of distribution. 
+Even now, in my third year of drinking out of the fire hydrant, I am reaching for more.
+
+There is an odd parallel in *Much Ado About Nothing* that Professor Stephen Greenblatt pointed out.
+Claude was discovered, in our pursuit to understand its soul, to have a lack of self-awareness, similar to Beatrice and Benedick, wanting things perhaps in their subconscious but fervently advocating for something else outwardly.^["In fact, most of the time models *fail* to demonstrate introspection—they’re either unaware of their internal states or unable to report on them coherently. " [https://www.anthropic.com/research/introspection](https://www.anthropic.com/research/introspection)] 
+The parallel in our society remains that while we accept these ideals of scientific optimality and market efficiency, why is it that the singular optimum it points to leaves us in an objectionable reality? 
+More specifically, how are we to believe we can live fulfilling lives as individuals in a world whose progress feels logical, wherein all noble goals can be derived and deduced from the beacon of competition and efficiency? 
+
+One answer, as Shakespeare or Castiglione might point out, is *sprezzatura*, to conceal our practice, and center graciousness and enchantedness in life. 
+Or perhaps, in the greater spirit of sprezzatura, to see such things as enchantedness, imagination, and social structure as the noble ends themselves—to understand the mainstream train of thought but ask for more.
