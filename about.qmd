@@ -3,9 +3,11 @@ title: "About"
 ---
 
 Hey! My name is Sarah Pan, and I'm a junior at MIT. 
-I'm interested in the highest leverage modes toward advancing machine intelligence.
-Previously, I've worked with Jeremy Howard at [answer.ai](https://www.answer.ai/) and on agents for the publics team at [Coatue](https://www.coatue.com/).
-Generally, I spend a lot of time training neural networks and thinking about [reverse DCFs](https://public.gps100.com/). 
-This blog will host occasional writing about projects I've done.
+I'm interested in intelligence, generally.
 
-Feel free to reach out on [Twitter](https://x.com/spantacular) or via email at [first name][last name]@mit.edu.
+I train stuff at [Baseten](https://labs.baseten.co/).
+Previously, I've worked on agents for the publics team at [Coatue](https://www.coatue.com/) and with Jeremy Howard at [answer.ai](https://www.answer.ai/).
+I love neural networks and [reverse DCFs](https://public.gps100.com/). 
+This blog will host occasional writing.
+
+Reach out on [Twitter](https://x.com/spantacular) or via email at [first name][last name]@mit.edu!
