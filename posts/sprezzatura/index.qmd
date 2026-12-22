@@ -2,7 +2,7 @@
 title: "On Sprezzatura"
 author:
   - "Sarah Pan"
-date: "2026-12-21"
+date: "2026-12-22"
 description: "A post-semester reflection / rant"
 image: "images/beatrice-and-benedick.jpeg"
 draft: false
@@ -35,9 +35,10 @@ Our reinforcement learning algorithms kinda suck.
 Our energy infrastructure is stuck in the ‘60s, and our chip manufacturing processes remain tightly bottlenecked. 
 Our very contraption of capitalism creates objectives whose outcomes, let alone externalities, affect us in unexpected and intractably complex ways. 
 
-It is hard to imagine a world where AI eliminates all useful work for humans when its inputs are so tightly restricted; it’s harder to imagine a world, even if AI proliferates at light speed, where we, with thousands of years of wondering and wishing and thinking under our belts, are content to bore ourselves tending to our gardens.
+It is hard to imagine a world where AI eliminates all useful work for humans when its inputs are so tightly restricted
+It’s harder to imagine a world, even if AI proliferates at light speed, where we, with thousands of years of wondering and wishing and thinking under our belts, are content to bore ourselves tending to our gardens.
 
-This conclusion would be hard to arrive at from certain circles because this is precisely the antithesis of our contemporary ideal of science and “meritocracy”—-that competition leads to optimal outcomes and unilateral benefits for those superior. 
+This conclusion would be hard to arrive at from certain circles because this is precisely the antithesis of our contemporary ideal of science and “meritocracy”—-that competition leads to optimal outcomes and unilateral benefits for the deserving. 
 Competition between companies leads to lower prices. 
 Differences in SAT scores and GPAs lead to our ability to admit the brightest students. 
 We are promised that competition filters out the unfit and leads to the identification and cultivation of greatness.
@@ -56,5 +57,5 @@ The parallel in our society remains that while we accept these ideals of scienti
 More specifically, how are we to believe we can live fulfilling lives as individuals in a world whose progress feels logical, wherein all noble goals can be derived and deduced from the beacon of competition and efficiency? 
 
 Instead, what if we, like Claude and Beatrice and Benedick, are simply mistaken about our own desires?
-What Shakespeare or Castiglione might point out is *sprezzatura*, to effectively conceal practice, and center graciousness and enchantedness in life. 
+What Shakespeare or Castiglione might point out is *sprezzatura*, to effectively conceal practice, and center graciousness and enchantedness in life.^[*Sprezzatura* is a concept from the Italian Renaissance, specifically from Baldaserre Castiglione's *The Book of the Courtier*. It means "to practice in all things a certain nonchalance [sprezzatura] which conceals all artistry and makes whatever one says or does seem uncontrived and effortless."]
 Or perhaps, in the greater spirit of sprezzatura, to exercise discipline and cultivate technical excellence, but to uphold such things as enchantedness, imagination, and social welfare as the noble ends themselves—to engross oneself with technological progress but never stop asking for more.
